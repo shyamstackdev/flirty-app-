@@ -1,11 +1,23 @@
-# Flirtly — Words. Feelings. Stories.
+<div align="center">
 
-[![Flutter](https://img.shields.io/badge/Flutter-Android%20API%2024%2B-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-%5E3.13.3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
-[![Offline First](https://img.shields.io/badge/Offline--First-SQLite-722C42)](https://www.sqlite.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-E8C7CC.svg)](./LICENSE)
+# Flirtly — Literary Library & Private Writing Studio
 
-**Flirtly** is a free, offline-first Android literary library, private writing studio, and visual quote card editor built with **Flutter & Dart**. Designed around an editorial burgundy-and-cream aesthetic, Flirtly gives readers and writers a calm, ad-free space to discover poetry, quotes, flirty lines, and affirmations, journal privately, and design shareable quote cards—without accounts, subscriptions, or internet dependency.
+<img src="assets/branding/flirtly_welcome.png" alt="Flirtly Logo" width="120" />
+
+<p>
+  <strong>A free, offline-first Android literary library, private writing studio, and visual quote card editor built with Flutter, Dart, Riverpod, and SQLite.</strong>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-Mobile%20App-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter Mobile App" />
+  <img src="https://img.shields.io/badge/Dart-%5E3.13.3-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart ^3.13.3" />
+  <img src="https://img.shields.io/badge/State-Flutter%20Riverpod-00A8E8?style=flat" alt="Flutter Riverpod" />
+  <img src="https://img.shields.io/badge/Database-SQLite%20Offline--First-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite Offline-First" />
+  <img src="https://img.shields.io/badge/Android-API%2024%2B-3DDC84?style=flat&logo=android&logoColor=white" alt="Android API 24+" />
+  <img src="https://img.shields.io/badge/License-MIT-722C42?style=flat" alt="MIT License" />
+</p>
+
+</div>
 
 ---
 
@@ -86,17 +98,21 @@ Keep your favorite words organized offline across four tabs:
 - **Media & Utilities**: `pdf`, `share_plus`, `image_picker`, `flutter_local_notifications`, `timezone`, `audioplayers`, `intl`, `uuid`, `url_launcher`
 
 ```text
-lib/
-├── main.dart                         # App entry, startup gate, onboarding & 5-tab shell
-├── app/                              # Theme, Riverpod providers & global scaffold keys
-├── data/
-│   ├── database/app_database.dart    # SQLite schema, seeding & queries
-│   └── seed/                         # Original content & 105 Studio templates
-├── domain/models/                    # ContentItem, Author & domain models
-├── services/                         # Daily streaks, notifications, PDF export & celebration audio
-└── ui/
-    ├── screens/                      # Home, Discover, Write, Studio, Library, Detail & Settings
-    └── widgets/                      # Reusable editorial UI components
+├── android/                          # Native Android configuration (API 24+, MainActivity)
+├── assets/                           # Bundled poetry JSON, branding images & streak audio
+├── documents/                        # Product Requirements Document (PRD)
+├── lib/
+│   ├── main.dart                     # App entry, startup gate, onboarding & 5-tab shell
+│   ├── app/                          # Theme, Riverpod providers & global scaffold keys
+│   ├── data/
+│   │   ├── database/app_database.dart # SQLite schema, seeding & queries
+│   │   └── seed/                     # Original content & 105 Studio templates
+│   ├── domain/models/                # ContentItem, Author & domain models
+│   ├── services/                     # Daily streaks, notifications, PDF export & celebration audio
+│   └── ui/
+│       ├── screens/                  # Home, Discover, Write, Studio, Library, Detail & Settings
+│       └── widgets/                  # Reusable editorial UI components
+└── test/                             # Unit & widget tests
 ```
 
 ---
@@ -136,6 +152,12 @@ flutter build apk --release
 ```
 The compiled APK will be output to `build/app/outputs/flutter-apk/app-release.apk`.  
 *(Note: The release build currently uses the debug signing config from the Flutter template for local testing. Configure a production keystore in `android/app/build.gradle.kts` before publishing to Google Play.)*
+
+---
+
+## Documentation
+
+- [Flirtly Product Requirements Document (PDF)](./documents/Flirtly_Product_Requirements_Document.pdf)
 
 ---
 
