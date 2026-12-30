@@ -1,0 +1,200 @@
+[
+  {
+    "id": "auth-william-shakespeare",
+    "name": "William Shakespeare",
+    "nationality": "English",
+    "lifespan": "1564–1616",
+    "biography": "English playwright, poet, and actor, widely regarded as the greatest writer in the English language.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/William%20Shakespeare",
+    "poem_count": 25,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-william-blake",
+    "name": "William Blake",
+    "nationality": "English",
+    "lifespan": "1757–1827",
+    "biography": "English poet, painter, and printmaker, a seminal figure of the Romantic Age.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/William%20Blake",
+    "poem_count": 25,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-george-gordon-lord-byron",
+    "name": "George Gordon, Lord Byron",
+    "nationality": "British",
+    "lifespan": "1788–1824",
+    "biography": "British Romantic peer and poet known for lyrical verse and narrative poems.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/George%20Gordon%2C%20Lord%20Byron",
+    "poem_count": 0,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-emily-dickinson",
+    "name": "Emily Dickinson",
+    "nationality": "American",
+    "lifespan": "1830–1886",
+    "biography": "American poet known for concise, introspective lyric poetry exploring love, nature, and immortality.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Emily%20Dickinson",
+    "poem_count": 25,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-elizabeth-barrett-browning",
+    "name": "Elizabeth Barrett Browning",
+    "nationality": "English",
+    "lifespan": "1806–1861",
+    "biography": "English Victorian poet celebrated for Sonnets from the Portuguese and social verse.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Elizabeth%20Barrett%20Browning",
+    "poem_count": 25,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-john-keats",
+    "name": "John Keats",
+    "nationality": "English",
+    "lifespan": "1795–1821",
+    "biography": "English Romantic poet famous for sensual imagery and odes exploring beauty and mortality.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/John%20Keats",
+    "poem_count": 20,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-percy-bysshe-shelley",
+    "name": "Percy Bysshe Shelley",
+    "nationality": "English",
+    "lifespan": "1792–1822",
+    "biography": "Major English Romantic poet celebrated for lyrical power and philosophical idealism.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Percy%20Bysshe%20Shelley",
+    "poem_count": 0,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-walt-whitman",
+    "name": "Walt Whitman",
+    "nationality": "American",
+    "lifespan": "1819–1892",
+    "biography": "American poet, essayist, and journalist, pioneer of free verse and author of Leaves of Grass.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Walt%20Whitman",
+    "poem_count": 25,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-robert-frost",
+    "name": "Robert Frost",
+    "nationality": "American",
+    "lifespan": "1874–1963",
+    "biography": "American poet known for realistic depictions of rural life and philosophical reflection. (Only pre-1929 public-domain works included.)",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Robert%20Frost",
+    "poem_count": 0,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-william-wordsworth",
+    "name": "William Wordsworth",
+    "nationality": "English",
+    "lifespan": "1770–1850",
+    "biography": "English Romantic poet who helped launch the Romantic Age alongside Samuel Taylor Coleridge.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/William%20Wordsworth",
+    "poem_count": 2,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-anne-bradstreet",
+    "name": "Anne Bradstreet",
+    "nationality": "English-American",
+    "lifespan": "1612–1672",
+    "biography": "First published poet in the American colonies, known for devotional and domestic love poetry.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Anne%20Bradstreet",
+    "poem_count": 8,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-paul-laurence-dunbar",
+    "name": "Paul Laurence Dunbar",
+    "nationality": "American",
+    "lifespan": "1872–1906",
+    "biography": "Influential African American poet, novelist, and playwright of the late 19th and early 20th centuries.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Paul%20Laurence%20Dunbar",
+    "poem_count": 9,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-edgar-allan-poe",
+    "name": "Edgar Allan Poe",
+    "nationality": "American",
+    "lifespan": "1809–1849",
+    "biography": "American writer, poet, editor, and literary critic known for macabre and romantic lyric verse.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Edgar%20Allan%20Poe",
+    "poem_count": 25,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-christina-rossetti",
+    "name": "Christina Rossetti",
+    "nationality": "English",
+    "lifespan": "1830–1894",
+    "biography": "English Victorian poet who wrote romantic, devotional, and children's poems.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Christina%20Rossetti",
+    "poem_count": 12,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-lord-alfred-tennyson",
+    "name": "Lord Alfred Tennyson",
+    "nationality": "English",
+    "lifespan": "1809–1892",
+    "biography": "Poet Laureate of Great Britain and Ireland, renowned for lyrical grace and Arthurian verse.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Lord%20Alfred%20Tennyson",
+    "poem_count": 20,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-robert-burns",
+    "name": "Robert Burns",
+    "nationality": "Scottish",
+    "lifespan": "1759–1796",
+    "biography": "Scottish poet and lyricist, widely regarded as the national poet of Scotland.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Robert%20Burns",
+    "poem_count": 25,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-oscar-wilde",
+    "name": "Oscar Wilde",
+    "nationality": "Irish",
+    "lifespan": "1854–1900",
+    "biography": "Irish poet and playwright celebrated for wit, aestheticism, and poignant late verse.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Oscar%20Wilde",
+    "poem_count": 8,
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "auth-emily-bronte",
+    "name": "Emily Bronte",
+    "nationality": "English",
+    "lifespan": "1818–1848",
+    "biography": "English novelist and poet known for intense, atmospheric verse and Wuthering Heights.",
+    "literary_background": "Public-domain classical literary heritage verified via PoetryDB catalog.",
+    "source_url": "https://poetrydb.org/author/Emily%20Bronte",
+    "poem_count": 12,
+    "verified_at": "2026-12-30"
+  }
+]
